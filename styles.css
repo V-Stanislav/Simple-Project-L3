@@ -71,6 +71,24 @@ footer {
 	margin-top: 3rem;
 }
 
+#galerie .galerie-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+#galerie .galerie-grid img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  #galerie .galerie-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Weather Applications Styling */
 .weather-container {
 	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
